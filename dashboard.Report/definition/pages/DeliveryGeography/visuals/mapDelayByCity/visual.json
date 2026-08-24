@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "mapDelayByCity",
+  "position": {
+    "x": 26,
+    "y": 151,
+    "z": 4,
+    "height": 314,
+    "width": 742,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "map",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_geography"
+                    }
+                  },
+                  "Property": "city"
+                }
+              },
+              "queryRef": "dim_geography.city",
+              "nativeQueryRef": "city",
+              "active": true
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Delivery Delay by City"
+                }
+              },
+              "queryRef": "_Measures.Avg Delivery Delay by City",
+              "nativeQueryRef": "Avg Delivery Delay by City"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Avg Delivery Delay by City'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

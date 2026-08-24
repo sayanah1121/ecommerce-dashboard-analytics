@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "columnFestive",
+  "position": {
+    "x": 653,
+    "y": 476,
+    "z": 7,
+    "width": 602,
+    "height": 226,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Festive Avg Delay"
+                }
+              },
+              "queryRef": "_Measures.Festive Avg Delay",
+              "nativeQueryRef": "Festive Avg Delay"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Non-Festive Avg Delay"
+                }
+              },
+              "queryRef": "_Measures.Non-Festive Avg Delay",
+              "nativeQueryRef": "Non-Festive Avg Delay"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Festive vs Non-Festive Delivery Delay'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
